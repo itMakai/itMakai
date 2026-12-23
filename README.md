@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&pause=1000&center=true&vCenter=true&width=600&height=70&duration=4000&lines=Hi+There!+%F0%9F%91%8B;I'm+Daniel+Makai!;Full+Stack+Developer;Backend+%26+AI%2FML+Engineer" alt="Typing SVG" />
 </h1>
 
-<h3 align="center">🎓 BSc IT Graduate &nbsp;·&nbsp; Full Stack Developer &nbsp;·&nbsp; Backend & AI/ML Engineer &nbsp;·&nbsp; 🇰🇪 Kenya</h3>
+<h3 align="center"> Full Stack Developer &nbsp;·&nbsp; Backend & AI/ML Engineer &nbsp;·&nbsp; 🇰🇪 Kenya</h3>
 
 <br/>
 
